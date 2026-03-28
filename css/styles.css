@@ -1,0 +1,123 @@
+body {
+    background: linear-gradient(#0b0f2a, #020412);
+    color: #e6e9ff;
+    font-family: Arial;
+    padding-top: 70px;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+/* Банер */
+#banner {
+    height: 50vh;
+    background: url("../img/banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Шар для блюру */
+#banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(0px);
+    transition: backdrop-filter 0.5s ease;
+}
+
+/* Коли активний blur */
+#banner.blur::after {
+    backdrop-filter: blur(3px);
+}
+
+/* Контент банера */
+.banner-content {
+    position: relative;
+    z-index: 1;
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* Лого */
+.logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+/* Секції */
+.section-block {
+    margin-top: 60px;
+    padding: 30px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 15px;
+}
+
+/* Карусель */
+.carousel img {
+    border-radius: 10px;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* галерея */
+
+.gallery-grid img{
+height:150px;
+object-fit:cover;
+transition:0.3s;
+}
+
+.gallery-grid img:hover{
+transform:scale(1.05);
+}
+
+/* фанарт */
+
+.fanart-placeholder{
+border:2px dashed rgba(255,255,255,0.3);
+border-radius:10px;
+color:#aaa;
+}
+
+/* Стиль для однієї блискітки */
+.sparkle {
+    position: absolute; 
+    background: white; 
+    border-radius: 50%; 
+    pointer-events: none; 
+    opacity: 0; 
+  
+    animation: sparkleAnim 3s linear infinite;
+}
+
+/* Опис анімації блискіток */
+@keyframes sparkleAnim {
+    0% {
+        transform: translateY(0) scale(0); 
+        opacity: 0; 
+    }
+    50% {
+        opacity: 0.8; 
+    }
+    100% {
+        transform: translateY(-100px) scale(1.2); 
+        opacity: 0; 
+    }
+}
+
+/* Стиль для активного пункту меню */
+.nav-link.active-link {
+    color: #0dcaf0 !important; /* Блакитний колір Bootstrap info */
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(13, 202, 240, 0.8);
+    border-bottom: 2px solid #0dcaf0;
+    transition: all 0.3s ease;
+}

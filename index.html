@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genshin Luna</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- Навігація -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <span class="navbar-brand"><i class="fa-solid fa-moon"></i> Genshin Luna</span>
+    <div>
+        <a href="#story" class="nav-link d-inline text-white">Сюжет</a>
+        <a href="#nod" class="nav-link d-inline text-white">Нод-Край</a>
+        <a href="#luna" class="nav-link d-inline text-white">Luna</a>
+    </div>
+</div>
+</nav>
+
+<!-- Банер -->
+<header id="banner">
+    <div class="banner-content text-center text-white">
+        <img src="assets/img/logo.png" class="logo mb-3">
+        <h1>Подорож світом Тейват</h1>
+        <button class="btn btn-light mt-3" id="startBtn">
+            Почати пригоду
+        </button>
+        <div class="like-container mt-4">
+    <button id="likeBtn" class="btn btn-outline-danger">
+        <span id="heart">🤍</span> <span id="likeCount">0</span>
+    </button>
+</div>
+    </div>
+</header>
+
+<main class="container">
+
+<!-- Основний сюжет -->
+<section id="story" class="section-block">
+<h2>Основний сюжет</h2>
+
+<p>
+Сюжет Genshin Impact розповідає про мандрівника, який шукає зниклого близнюка у світі Тейват, 
+який раніше не вдалося близнюкам покинути. У супроводі новоспеченого компаньйона Паймон герою 
+потрібно дослідити сім регіонів, кожен з яких керується своїм богом — Архонтом. Метою є розкрити 
+таємниці світу, пізнати його, аби потім возз'єднатися з близнюком. 
+</p>
+
+<div id="storyCarousel" class="carousel slide">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="assets/img/prologue.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/prologue1.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/traveler.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/traveler1.jpg" class="d-block w-100">
+</div>
+</div>
+<button class="carousel-control-prev" data-bs-target="#storyCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" data-bs-target="#storyCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+</section>
+
+<!-- Нод-Край -->
+<section id="nod" class="section-block">
+<h2>Регіон Нод-Край</h2>
+
+<p>
+Нод-Край — автономний регіон, розташований на півдні Сніжної. Він тісно пов'язаний з трьома 
+Місяцями, що колись існували в Тейваті. Мешканці острова Хійсі Діти Морозного Місяця поклоняються 
+Діві Місяця Куутар, статуї якої розташовані по всьому Нод-Краю.
+Найбільше місто Нод-Краю — Місто Наша.
+Дія тому «Пісня порожньої місяця» розгортається в цьому регіоні.
+</p>
+
+<p>
+Благословенна місяцем земля, розташована на північному заході Тейвату. Слідуйте за срібною ниткою, 
+витканою молодиком, перетньте різкі вітри і замерзлу тундру, поки озера, немов уламки розбитого 
+дзеркала, не відіб'ють вічний блиск інею. Дні короткі, але в довгі ночі світло і пісні нового місяця 
+ніжно пестять обличчя Мандрівників. Запаліть вогні в вежі, щоб справжнє світло місяця знову засяяло 
+над цією землею.
+</p>
+
+<div id="nodCarousel" class="carousel slide">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="assets/img/hiisi.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/lempo.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/paha.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/voidsea.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/wavechaser.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/ashveil.jpg" class="d-block w-100">
+</div>
+</div>
+<button class="carousel-control-prev" data-bs-target="#nodCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" data-bs-target="#nodCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+</section>
+
+<!-- Luna -->
+<section id="luna" class="section-block">
+<h2>Оновлення Luna</h2>
+
+<p><b>Фатуї</b> — за наказом Цариці армія під прапором Блідої зірки і Провісники були 
+    відкликані з регіонів назад до Сніжної і розквартировані в Нод-Краї.</p>
+
+    <div id="fatuiCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/fatui1.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/fatui.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/tsaritsa.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/pero.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/dottore.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/arlecchino.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/pulchinella.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/sandrone.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/pantalone.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/tartaglia.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#fatuiCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#fatuiCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Гільдія шукачів пригод</b> — у регіоні знаходиться головний опорний пункт організації на 
+    території Сніжної, покликаний допомагати мандрівникам. Після прибуття до північного міста 
+    головного героя має зустріти хтось важливий зі штабу самої гільдії, ймовірно, справжня Катерина.</p>
+
+<div id="guildCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/guild1.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/guild.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#guildCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#guildCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Шабаш Відьом</b> — приваблені драмами і конфліктами, що відбуваються в північному регіоні, деякі відьми 
+    з'являться в Нод-Краї, щоб зібрати інформацію.</p>
+
+<div id="hexenzirkelCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/hexenzirkel.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/TheHexenzirkel.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/mond.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/alice.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/nicole.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/barbeloth.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/octavia.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/andersdotter.jpg" class="d-block w-100">
+        </div>
+
+           <div class="carousel-item">
+            <img src="assets/img/ivanovna.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#hexenzirkelCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#hexenzirkelCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Викрадачі скарбів</b> — Нод-Край є батьківщиною всіх злочинців і злодіїв, що зустрічаються 
+    по всьому Тейвату. Десь у північних землях, згідно з легендами, заховано скарб відомого злодія 
+    Ріда Міллера.</p>
+
+<div id="hoardersCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/hoarders.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/Treasure_Hoarders.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#hoardersCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#hoardersCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Майстерня крумкаке «Дзинь-Клац»</b> — велика організація, що займається виготовленням різних 
+    механізмів для Сніжної. Її засновницею є талановита дівчина, яка колись поставила перед собою 
+    мету створити найкращий пристрій для виготовлення вафельних трубочок крумкаке.</p>
+
+<div id="craftshopCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/craftshop.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/krumkake.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/aino.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/ineffa.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#craftshopCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#craftshopCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Гільдія Войнича</b> — об'єднання торговців, що займається організацією безпеки на території 
+    Нод-Краю. Наймані бійці захищають місцевих і іноземних підприємців від розбійників, що орудують 
+    у регіоні.</p>
+
+<div id="voynichCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/voynich.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/Voynich_Guild_Teaser.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#voynichCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#voynichCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Альви засніженої країни</b> — ельфи, які колись були послідовниками першого Кріо Архонта Сніжної, 
+    що походив з цього ж народу. Незважаючи на те, що часи, коли вони правили всім північним регіоном, 
+    вже минули, вони досі мають значний вплив на справи королівства.</p>
+
+<div id="faeCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/SnowlandFae.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/TheSnowlandFae.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/TheSnowlandFae.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/flins.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#faeCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#faeCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Діти Морозного Місяця</b> — послідовники богині місяця і нащадки тих, кому в давні часи протегував 
+    сам Морозний Місяць. Покинувши цивілізацію після того, як Першопочатковий зруйнував її небесними 
+    шипами, вони оселилися на території Нод-Краю і донині ховаються від місцевих жителів і Сніжної.</p>
+
+<div id="frostmoonCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/Frostmoon.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/Frostmoon1.jpg" class="d-block w-100">
+        </div>
+
+         <div class="carousel-item">
+            <img src="assets/img/lauma.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#frostmoonCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#frostmoonCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Світлоносці</b> — найдавніша організація Нод-Краю, що займалася захистом регіону від сил Безодні 
+    та навал Дикого полювання. Зі зростанням ворожих сил воїни фракції значно послабили свої позиції.</p>
+
+<div id="lightkeepersCarousel" class="carousel slide my-4">
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+            <img src="assets/img/Lightkeepers.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/Lightkeepers1.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/flins.jpg" class="d-block w-100">
+        </div>
+
+        <div class="carousel-item">
+            <img src="assets/img/illuga.jpg" class="d-block w-100">
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#lightkeepersCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" data-bs-target="#lightkeepersCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<p><b>Дике Полювання</b> — армія Безодні, яка регулярно здійснює набіги на Нод-Край. Невідомо, яких 
+    цілей досягають ці воїни, за чутками, вони намагаються щось відшукати.</p>
+
+<div id="WildHuntCarousel" class="carousel slide">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="assets/img/WildHunt.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/WildHunt1.jpg" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="assets/img/rerir.jpg" class="d-block w-100">
+</div>
+</div>
+<button class="carousel-control-prev" data-bs-target="#WildHuntCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" data-bs-target="#WildHuntCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section id="gallery" class="container my-5">
+<h2 class="text-center mb-4">Галерея</h2>
+
+<div class="row g-3 gallery-grid">
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/lempo.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/hiisi.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/ashveil.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/paha.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/wavechaser.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-lg-2 col-md-3 col-6">
+<img src="assets/img/krumkake.jpg" class="img-fluid rounded">
+</div>
+
+</div>
+</section>
+
+
+<!-- ФАН РОБОТИ -->
+<section id="fanart" class="container my-5">
+<h2 class="text-center mb-4">Фанатські роботи</h2>
+
+<p class="text-center text-muted">
+Тут згодом будуть розміщені роботи фанатів.
+</p>
+
+<div class="fanart-placeholder text-center p-5">
+Місце для майбутніх фанартів
+</div>
+
+</section>
+
+</main>
+
+<footer class="text-center p-3">
+© 2026 Genshin Luna
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
